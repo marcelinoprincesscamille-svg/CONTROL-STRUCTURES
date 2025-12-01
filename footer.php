@@ -1,6 +1,6 @@
 <!---Marcelino, Princess Camille
 CYB 201
-NOV 27, 2025--->
+NOV 28, 2025--->
 <!DOCTYPE html>
 <html>
     <head>
@@ -8,7 +8,6 @@ NOV 27, 2025--->
         <link rel="stylesheet" href="css/styles.css">
     </head>
     <body>
-        <footer><&copy:<?php echo 'Princess Camille Marcelino || 2025';?></footer>
+        <footer><?php echo 'Princess Camille Marcelino &copy; 2025';?></footer>
     </body>
 </html>
-
